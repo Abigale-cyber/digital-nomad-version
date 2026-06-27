@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="无相智镜Studio作品集：AI产品策略、AI应用开发、教育培训与内容增长。"
+    />
+    <title>无相智镜Studio｜工作室作品集</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232f73f6'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='28' font-family='serif' fill='white'%3E无%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-ambient" aria-hidden="true">
+      <span class="ambient-orb ambient-orb-one"></span>
+      <span class="ambient-orb ambient-orb-two"></span>
+      <span class="ambient-grid"></span>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="主导航">
+        <a class="brand" href="#home" aria-label="返回首页">
+          <span class="brand-mark">无</span>
+          <span class="brand-copy">
+            <strong>无相智镜Studio</strong>
+            <small>AI Product Studio</small>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#about">我们是谁</a>
+          <a href="#projects">项目</a>
+          <a href="#contact">合作</a>
+        </div>
+
+        <a class="button button-primary nav-button" href="#projects">
+          查看项目
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4" /></svg>
+        </a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span>PORTFOLIO 2026</span></p>
+          <h1>
+            <span>把 AI 能力</span>
+            <span>做成清晰可用</span>
+            <span>的产品。</span>
+          </h1>
+          <p class="hero-lead">
+            无相智镜Studio面向教育机构、企业服务与培训增长场景，提供从产品策略、AI应用开发到内容表达的一体化共创。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              查看项目
+              <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4" /></svg>
+            </a>
+            <button class="button button-secondary" type="button" data-open-contact>发起合作</button>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal" aria-label="工作室核心能力">
+          <p class="panel-kicker">CAPABILITY MAP</p>
+          <div class="capability-stack">
+            <span>产品策略</span>
+            <span>AI应用开发</span>
+            <span>教育培训</span>
+            <span>内容增长</span>
+          </div>
+          <div class="hero-keywords" aria-label="核心关键词">
+            <span>Product Strategy</span>
+            <span>AI Application</span>
+            <span>Learning Experience</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-head reveal">
+          <p class="section-label">/ 我们是谁 <span>[ 01 ]</span></p>
+          <h2>工作室介绍</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <p>
+              “无相”不是没有方向，而是不被固定身份、路径或工具定义。我们希望 AI 能按真实场景变化：可以成为导师、陪练、服务台，也可以成为企业内部的知识与流程智能体。
+            </p>
+            <p>
+              因此，无相智镜Studio会先定义用户、任务和知识边界，再把大模型能力组合成可体验、可迭代、可交付的产品原型或业务系统。
+            </p>
+          </article>
+
+          <div class="studio-members reveal" aria-label="工作室成员">
+            <article class="member-card">
+              <span class="member-name">Abi</span>
+              <p>北大风景园林 → AI产品</p>
+              <small>全职创业，北大学姐玩转 Vibe Coding</small>
+            </article>
+            <article class="member-card">
+              <span class="member-name">沝沝</span>
+              <p>普本建筑专业 → AI产品</p>
+              <small>在职转行，白天上班晚上改 Prompt</small>
+            </article>
+          </div>
+
+          <div class="about-points reveal" aria-label="工作室能力">
+            <div><strong>01</strong><span>产品定位与需求拆解</span></div>
+            <div><strong>02</strong><span>RAG / Agent 原型与应用开发</span></div>
+            <div><strong>03</strong><span>AI教育培训与内容增长</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section project-index-section" id="projects">
+        <div class="section-head reveal">
+          <p class="section-label">/ 项目总览 <span>[ 02 ]</span></p>
+          <h2>服务案例</h2>
+        </div>
+        <div class="project-index-list reveal" id="projectIndex" aria-label="项目总览"></div>
+      </section>
+
+      <section class="project-stories" id="projectSections" aria-label="项目详情"></section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card reveal">
+          <div>
+            <p class="section-label light-label">/ 合作入口 <span>[ 06 ]</span></p>
+            <h2>把下一个 AI 场景，拆成可以验证的产品。</h2>
+          </div>
+          <div class="contact-side">
+            <p>适合 AI 产品共创、企业服务台、教育培训系统、知识库问答与内容增长合作。</p>
+            <button class="button button-white" type="button" data-open-contact>
+              查看合作方式
+              <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark">无</span>
+        <span class="brand-copy">
+          <strong>无相智镜Studio</strong>
+          <small>AI Product Studio</small>
+        </span>
+      </a>
+      <span>© 2026 WUXIANG ZHIJING STUDIO</span>
+      <span>成都 · 可远程协作</span>
+    </footer>
+
+    <dialog class="contact-dialog" id="contactDialog">
+      <button class="dialog-close" type="button" data-close-contact aria-label="关闭">×</button>
+      <p class="section-label">CONTACT</p>
+      <h2>合作联系入口已预留</h2>
+      <p>下一轮可在这里接入微信二维码、邮箱或合作需求表单。</p>
+      <a class="button button-primary" href="#projects" data-close-contact>先查看项目</a>
+    </dialog>
+  </body>
+</html>
